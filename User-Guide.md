@@ -1,4 +1,4 @@
-# Rough guide by Simon Niemeyer
+Rough guide by *Simon Niemeyer*
 
 ## Introduction
 TODO
