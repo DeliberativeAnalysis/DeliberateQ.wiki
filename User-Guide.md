@@ -1,12 +1,16 @@
 # Rough guide by Simon Niemeyer
 
+## Introduction
+TODO
+
+## Installation
+TODO
+
+## Usage
 Welcome to DeliberateQ. Below I’ve provided a very brief run through of how to do a basic analysis.
 
 The thing to remember about this software is that it has been developed to do more than what is usually done in Q analysis. For example: I do analyses that combine Q data with preference data to explore the relationships at stages of a longitudinal study (usually before and after deliberation). The figure below shows an example of an [Intersubjective Consistency plot](http://deliberativedemocracy.anu.edu.au/documents/Deliberative%20Ends%20(final).pdf). This will not be relevant to most studies.
 
-## Installation
-
-## Usage
 [[images/image2.png]]
 
 This version of the program also works Q data along (i.e. without preference data) so it's more accessible for other kinds of users. 
